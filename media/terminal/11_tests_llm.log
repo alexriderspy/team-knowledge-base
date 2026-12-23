@@ -1,7 +1,7 @@
-sreemanti@MacBook-Pro team-knowledge-base % python -m pytest -m llm -v
+$ python -m pytest -m llm -v
 ============================= test session starts ==============================
 platform darwin -- Python 3.12.7, pytest-9.1.1, pluggy-1.7.0 -- /private/tmp/claude-502/-Users-sreemanti-Documents-Youtube-and-Insta/4b838eec-63ff-459a-94fc-a5c45df85245/scratchpad/venv/bin/python
-rootdir: /Users/sreemanti/Documents/Youtube and Insta/videos/team-knowledge-base/project
+rootdir: /path/to/team-knowledge-base
 configfile: pytest.ini
 plugins: anyio-4.15.1
 collecting ... collected 98 items / 89 deselected / 9 selected

@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro team-knowledge-base % python -m kb.ingest
+$ python -m kb.ingest
 drive: 10 documents, 31 chunks
 jira: 8 documents, 8 chunks
 {'documents': 18, 'chunks': 39, 'acl_rows': 27} 

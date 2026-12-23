@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro team-knowledge-base % python demo/show_token.py asha
+$ python demo/show_token.py asha
 token: eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwi...  (1455 characters)
 
 header: {'alg': 'RS256', 'typ': 'JWT', 'kid': 'gaS0JvSnPTYfyxsnGbefSQpDSfHEviDV2LCYJXUNfqM'}

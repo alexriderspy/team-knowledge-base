@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro team-knowledge-base % python -m uvicorn app.main:app --port 62781
+$ python -m uvicorn app.main:app --port 62781
 INFO:     Started server process [65401]
 INFO:     Waiting for application startup.
 INFO:     Application startup complete.
@@ -91,9 +91,9 @@ Traceback (most recent call last):
   File "/private/tmp/claude-502/-Users-sreemanti-Documents-Youtube-and-Insta/4b838eec-63ff-459a-94fc-a5c45df85245/scratchpad/venv/lib/python3.12/site-packages/fastapi/telemetry/_api.py", line 244, in _run_sync_endpoint
     return function(**arguments)
            ^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/sreemanti/Documents/Youtube and Insta/videos/team-knowledge-base/project/app/main.py", line 56, in callback
+  File "/path/to/team-knowledge-base/app/main.py", line 56, in callback
     oidc.verify(tokens["access_token"])
-  File "/Users/sreemanti/Documents/Youtube and Insta/videos/team-knowledge-base/project/app/auth.py", line 55, in verify
+  File "/path/to/team-knowledge-base/app/auth.py", line 55, in verify
     return jwt.decode(token, key, algorithms=["RS256"], audience=self.s.oidc_client_id,
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/private/tmp/claude-502/-Users-sreemanti-Documents-Youtube-and-Insta/4b838eec-63ff-459a-94fc-a5c45df85245/scratchpad/venv/lib/python3.12/site-packages/jwt/api_jwt.py", line 370, in decode

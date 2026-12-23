@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro team-knowledge-base % python -m kb.ask --retrieve-only --email asha.kulkarni@vardhanpumps.in --groups engineering What's the latest on the Shree Agro VS-200 order?
+$ python -m kb.ask --retrieve-only --email asha.kulkarni@vardhanpumps.in --groups engineering What's the latest on the Shree Agro VS-200 order?
 user: asha.kulkarni@vardhanpumps.in  groups: ['engineering']
 
   0.708  Postmortem: VS-200 mechanical seal failures (Sep 2026)

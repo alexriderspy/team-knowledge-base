@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro team-knowledge-base % python -m kb.ask --email rohan.mehta@vardhanpumps.in --groups sales What's the latest on the Shree Agro VS-200 order?
+$ python -m kb.ask --email rohan.mehta@vardhanpumps.in --groups sales What's the latest on the Shree Agro VS-200 order?
 user: rohan.mehta@vardhanpumps.in  groups: ['sales']
 
 The latest on the Shree Agro VS-200 order is that the first lot of 24 units is set to ship on 15 November, and the second lot of 16 units is scheduled for 20 December. There are issues with seal leaks on the first units, and the customer wants these fixed before the second shipment. [1] 
